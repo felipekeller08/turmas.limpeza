@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cadastro de Turma</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    table {
+      width: 100%;
+      margin-top: 30px;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background: #003366;
+      color: white;
+    }
+    td button {
+      background: #f37021;
+      color: white;
+      padding: 5px 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 2px;
+    }
+    .excluir {
+      background: crimson;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Cadastrar Nova Turma</h1>
+    <input type="text" id="nomeTurma" placeholder="Nome da Turma" />
+    <textarea id="alunos" placeholder="Digite os nomes dos alunos, um por linha"></textarea>
+    <button id="cadastrar">Cadastrar Turma</button>
+
+    <h2 style="margin-top: 40px;">Turmas Cadastradas</h2>
+    <table id="tabelaTurmas">
+      <thead>
+        <tr>
+          <th>Turma</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- As turmas serão carregadas aqui -->
+      </tbody>
+    </table>
+  </div>
+
+<script type="module" src="turmas.js"></script>
+</body>
+</html>
